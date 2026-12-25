@@ -27,6 +27,9 @@
 
 只需 Python 3.10+（仅用标准库，无需 `pip install` 任何依赖）：
 
+- **Windows 一键启动**：直接双击文件夹里的 **`Start SkillLux.bat`**
+- **命令行启动（Windows / macOS / Linux）**：
+
 ```bash
 python run_skilllux.py --open
 ```

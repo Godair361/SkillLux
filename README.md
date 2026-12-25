@@ -27,6 +27,9 @@ Before installing a third-party AI Skill, most users only see a short marketing 
 
 Requires Python 3.10+ (standard library only — nothing to `pip install`).
 
+- **Windows (one-click):** double-click **`Start SkillLux.bat`** in the project folder
+- **Command line (Windows / macOS / Linux):**
+
 ```bash
 python run_skilllux.py --open
 ```
