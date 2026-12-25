@@ -5,7 +5,7 @@
 <h1 align="center">SkillLux</h1>
 
 <p align="center">
-  <strong>Local-first security nutrition label for AI Skills.</strong><br/>
+  <strong>Local-first preflight security report for AI Skills.</strong><br/>
   Inspect permissions, hidden instructions, and Python AST data flows before you run an unfamiliar <code>SKILL.md</code>.
 </p>
 
@@ -19,7 +19,7 @@
 
 Before installing a third-party AI Skill, most users only see a short marketing description. Existing open-source scanners are either heavy enterprise CLIs, require cloud accounts, or output jargon that is hard for non-security developers to interpret.
 
-**SkillLux** runs **100% locally** with **zero third-party Python dependencies** and produces a calm, plain-language **6-axis permission nutrition label** — highlighting the exact lines behind any warning without executing a single line of the inspected Skill.
+**SkillLux** runs **100% locally** with **zero third-party Python dependencies** and produces a calm, plain-language **6-item permission summary** — highlighting the exact lines behind any warning without executing a single line of the inspected Skill.
 
 ---
 
@@ -36,6 +36,7 @@ This starts a local-only server bound strictly to `127.0.0.1:8765` and opens the
 - **Drag & drop** a Skill folder, `SKILL.md`, or script (supports streaming scan for large files up to `64 MB`)
 - **Zero uploads** — all scanning stays on your machine; inspected code is never executed
 - **Optional local cross-check** — if installed on your machine, you can toggle read-only **Windows Defender** (`MpCmdRun.exe -DisableRemediation`), **SkillShield**, or **Cisco `skill-scanner`** as standalone comparison cards
+- **Bilingual UI (`中 / EN`)** — auto-detects browser language with a one-click topbar toggle (covers all UI views, 15 sample cards, finding rules, extra-engine cards, and PNG card export)
 - **Standalone HTML preview** — you can also open `prototype/index.html` directly (includes 15 pre-scanned real & synthetic examples)
 
 ---
@@ -113,7 +114,7 @@ skilllux/
   ast_audit.py     # Pure-stdlib Python AST taint & obfuscation analyzer
   server.py        # Local-only HTTP server (127.0.0.1)
 prototype/
-  index.html       # Self-contained Swiss-editorial nutrition-label UI
+  index.html       # Self-contained Swiss-editorial bilingual UI (中 / EN)
 benchmark/
   fixtures/        # 12 harmless synthetic fixtures (T01–T12)
   benign/          # B01 defense guide + 15 real GitHub Skills (SOURCES.json)

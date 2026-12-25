@@ -1,4 +1,4 @@
-# DESIGN.md — SkillLux Security Nutrition Label
+# DESIGN.md — SkillLux Preflight Security Report
 
 > 本文件用于严格约束 AI 生成或修改界面时的审美标准。每次改版前先读本文件，**一次只改一个维度**（布局 / 间距 / 文案 / 设计令牌）。
 
@@ -45,6 +45,6 @@
 - **Home (`检测`)**: Opens in a calm **empty upload state** first (single centered dropzone card + `选择文件夹` / `选择文件` + quiet link to `示例` page). Never dump a pre-filled dense report on first load.
 - **Examples (`示例`)**: Dedicated gallery page showing curated benchmark sample cards (`高危` / `需留意` / `通过`) — clicking any card opens the full report with a `← 返回示例` button.
 - **Report View (`导出体检卡 PNG` shown only here)**:
-  1. **3-Second Decision Zone**: Status stamp (`通过` / `需留意` / `高危`) + one-line plain-language verdict (hover reveals floating `复制摘要` button near pointer) + 6-cell Permission Nutrition Label (`文件读取` / `文件写入` / `终端命令` / `外部联网` / `凭证路径` / `隐蔽指令`).
+  1. **3-Second Decision Zone**: Status stamp (`通过` / `需留意` / `高危`) + one-line plain-language verdict (hover reveals floating `复制摘要` button near pointer) + 6-cell Permission Summary (`权限概览`：`文件读取` / `文件写入` / `终端命令` / `外部联网` / `凭证路径` / `隐蔽指令`).
   2. **Evidence List**: Sorted high → low. Strictly 3 elements per row: plain-language risk title, `file:line` mono path, one-line explanation compared against `官方声称的功能`.
   3. **Read-Only Code Inspector (Hidden by Default)**: Keep source code hidden behind explicit `"查看源码"` / `"查看代码"` buttons to keep the default report calm and approachable for non-coders. Clicking opens a clean right-side slide-over drawer (`Esc` / backdrop click to close), with horizontal scroll (NO mid-word `break-all`) and highlighted target line.
