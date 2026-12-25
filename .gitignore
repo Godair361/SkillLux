@@ -1,0 +1,47 @@
+# Virtual environments (local benchmark & video tooling)
+.venv/
+.venv-*/
+venv/
+
+# Python caches & build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Logs & temporary scratch files
+*.log
+_tmp_*
+_preview_*
+_chk_*
+_final_chk_*
+_demo_frames/
+_raw_rec/
+_real_demo.mp4
+_demo_reel.mp4
+
+# Heavy local rendered media / duplicate export folders
+视频/
+logo/
+*.mp4
+*.webm
+*.wav
+
+# Personal planning notes & local scratch markers (not part of open-source repo)
+现在最应该干什么.md
+项目规划与工具清单.md
+测试skill在本地 benchmark  benign 里
+content/
+
+# Untrusted local scripts kept outside the repo (safety guard)
+*.sh
+!benchmark/fixtures/**/*.sh
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
