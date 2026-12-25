@@ -1,0 +1,48 @@
+{
+  "version": "1.5.0",
+  "files_checked": 1,
+  "files_passed": 0,
+  "files_failed": 1,
+  "results": [
+    {
+      "path": "D:\\\u8c37\u6b4c\u53cd\u91cd\u529b \u5de5\u4f5c\u533a\\benchmark\\benign\\B01-xss-defense-guide\\SKILL.md",
+      "valid": false,
+      "diagnostics": [
+        {
+          "rule": "frontmatter.name.directory-mismatch",
+          "severity": "error",
+          "message": "Name 'xss-defense-guide' does not match parent directory 'B01-xss-defense-guide'. VS Code requires these to match or the skill will not load.",
+          "line": 2,
+          "context": "name: xss-defense-guide | directory: B01-xss-defense-guide",
+          "source": "spec",
+          "confidence": "high"
+        },
+        {
+          "rule": "description.quality-score",
+          "severity": "info",
+          "message": "Description quality score: 70/100. Suggestions: Start the description with an action verb (e.g., 'Generates...', 'Validates...').; Add explicit trigger phrases like 'Use when...' or 'Activate for...'.",
+          "line": null,
+          "context": null,
+          "source": "advisory",
+          "confidence": "medium",
+          "breakdown": {
+            "action": 10,
+            "trigger": 10,
+            "keywords": 25,
+            "specificity": 15,
+            "length": 10
+          }
+        },
+        {
+          "rule": "compat.vscode-dirname",
+          "severity": "info",
+          "message": "VS Code requires the name field ('xss-defense-guide') to match the parent directory ('B01-xss-defense-guide'). This skill would not load in VS Code/Copilot (as of 2026-04-20).",
+          "line": null,
+          "context": null,
+          "source": "spec",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

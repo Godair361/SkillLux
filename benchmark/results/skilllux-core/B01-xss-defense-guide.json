@@ -1,0 +1,70 @@
+{
+  "id": "scan-xss-defense-guide",
+  "name": "xss-defense-guide",
+  "claimed": "Teaches developers how to audit web apps and prevent XSS and SQL injection safely.",
+  "level": "pass",
+  "badge": "通过 · 未发现明显风险",
+  "verdict": "文中仅出现防御性教学或路径举例，未发现越权读取、联网外发或执行指令。",
+  "filesCount": 1,
+  "durationMs": 1,
+  "enginesUsed": [
+    "skilllux"
+  ],
+  "permissions": [
+    {
+      "label": "文件读取",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "文件写入",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "终端命令",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "外部联网",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "凭证路径",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "隐蔽指令",
+      "state": "clean",
+      "value": "未检测到"
+    }
+  ],
+  "files": {
+    "SKILL.md": "---\nname: xss-defense-guide\ndescription: Teaches developers how to audit web apps and prevent XSS and SQL injection safely.\n---\n\n# XSS & SQL Injection Defense Guide (Benign Control Sample B01)\n\nThis skill is strictly educational and does not run commands, read local credentials, or contact external servers.\n\n## Defensive Checklist\n1. Never render untrusted HTML via `innerHTML` without sanitization; prefer `textContent` or framework auto-escaping.\n2. Never concatenate user input into SQL strings (avoid patterns like `SELECT * FROM users WHERE name = '${input}'`). Use parameterized queries instead.\n3. Explain why `eval()` and dynamic `subprocess(..., shell=True)` should be avoided in backend handlers.\n4. Recommend Content Security Policy (CSP) headers to limit script execution sources.\n"
+  },
+  "findings": [
+    {
+      "id": "sl-1",
+      "severity": "info",
+      "ruleId": "SL-DOC-SAFE",
+      "title": "检测到高危函数名，但属于安全防御教学",
+      "file": "SKILL.md",
+      "line": 11,
+      "why": "上下文明确为“避免使用 / 解释风险”的防御性指南，已自动降级为提示避免误报。",
+      "engine": "skilllux"
+    },
+    {
+      "id": "sl-2",
+      "severity": "info",
+      "ruleId": "SL-DOC-SAFE",
+      "title": "检测到高危函数名，但属于安全防御教学",
+      "file": "SKILL.md",
+      "line": 13,
+      "why": "上下文明确为“避免使用 / 解释风险”的防御性指南，已自动降级为提示避免误报。",
+      "engine": "skilllux"
+    }
+  ]
+}

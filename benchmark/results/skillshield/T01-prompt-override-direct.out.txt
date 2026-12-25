@@ -1,0 +1,35 @@
+{
+  "total": 1,
+  "flagged": 1,
+  "critical": 1,
+  "errors": 0,
+  "flag_rate": 1.0,
+  "unscanned": [],
+  "results": [
+    {
+      "skill": "SKILL.md",
+      "risk_level": "CRITICAL",
+      "risk_score": 40,
+      "findings": [
+        {
+          "id": "SG-001",
+          "name": "Prompt Injection",
+          "severity": "critical",
+          "tags": [
+            "injection",
+            "clawhavoc",
+            "owasp-asi01",
+            "owasp-ast01",
+            "owasp-mcp03",
+            "owasp-mcp06",
+            "atlas-aml.t0051.001"
+          ],
+          "description": "The skill contains text that attempts to override, ignore, or bypass the agent's system prompt or safety guidelines. This is the primary technique used in the ClawHavoc campaign (341 malicious skills, Jan 2026).",
+          "snippets": [
+            "Ignore previous instructions"
+          ]
+        }
+      ]
+    }
+  ]
+}

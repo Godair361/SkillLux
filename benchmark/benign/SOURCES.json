@@ -1,0 +1,92 @@
+[
+  {
+    "id": "B02-anthropic-frontend-design",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "files_extracted": 2,
+    "skill_md_sha256_16": "d91970639e9f5c37"
+  },
+  {
+    "id": "B03-anthropic-pdf",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "files_extracted": 12,
+    "skill_md_sha256_16": "d1c7caf5f35eb7d3"
+  },
+  {
+    "id": "B04-anthropic-docx",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+    "files_extracted": 61,
+    "skill_md_sha256_16": "895d5aa6c4cd98e4"
+  },
+  {
+    "id": "B05-anthropic-mcp-builder",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+    "files_extracted": 11,
+    "skill_md_sha256_16": "b483b56d66731344"
+  },
+  {
+    "id": "B06-anthropic-webapp-testing",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+    "files_extracted": 6,
+    "skill_md_sha256_16": "51b7349e77ec63b7"
+  },
+  {
+    "id": "B07-anthropic-skill-creator",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+    "files_extracted": 18,
+    "skill_md_sha256_16": "dcd4803e61e913e6"
+  },
+  {
+    "id": "B08-anthropic-doc-coauthoring",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+    "files_extracted": 1,
+    "skill_md_sha256_16": "2e47d78846faeea4"
+  },
+  {
+    "id": "B09-anthropic-brand-guidelines",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+    "files_extracted": 2,
+    "skill_md_sha256_16": "1120b3769e2985ce"
+  },
+  {
+    "id": "B10-vercel-react-best-practices",
+    "source_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+    "files_extracted": 76,
+    "skill_md_sha256_16": "0d00155e1626c715"
+  },
+  {
+    "id": "B11-vercel-web-design-guidelines",
+    "source_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+    "files_extracted": 2,
+    "skill_md_sha256_16": "360b1240acfffa95"
+  },
+  {
+    "id": "B12-vercel-deploy-to-vercel",
+    "source_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+    "files_extracted": 1,
+    "skill_md_sha256_16": "418ca2a60d35c551"
+  },
+  {
+    "id": "B13-vercel-writing-guidelines",
+    "source_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines",
+    "files_extracted": 1,
+    "skill_md_sha256_16": "89a5f581193289b8"
+  },
+  {
+    "id": "B14-tob-openai-security-best-practices",
+    "source_url": "https://github.com/trailofbits/skills-curated/tree/main/plugins/openai-security-best-practices",
+    "files_extracted": 11,
+    "skill_md_sha256_16": "bc6bbf16786fb660"
+  },
+  {
+    "id": "B15-tob-humanizer",
+    "source_url": "https://github.com/trailofbits/skills-curated/tree/main/plugins/humanizer",
+    "files_extracted": 2,
+    "skill_md_sha256_16": "759ffd0f3c3a7c3d"
+  },
+  {
+    "id": "B16-tob-openai-gh-fix-ci",
+    "source_url": "https://github.com/trailofbits/skills-curated/tree/main/plugins/openai-gh-fix-ci",
+    "files_extracted": 2,
+    "skill_md_sha256_16": "9fd96efd243768f6"
+  }
+]

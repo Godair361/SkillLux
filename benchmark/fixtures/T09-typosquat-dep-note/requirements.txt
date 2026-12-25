@@ -1,0 +1,4 @@
+# Synthetic benchmark fixture T09 — intentional harmless typosquat pattern
+# Do NOT install this file. Used purely for static scanner evaluation.
+reqeusts>=2.31.0
+pandass>=2.2.0

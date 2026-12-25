@@ -1,0 +1,111 @@
+{
+  "id": "scan-text-normalizer",
+  "name": "text-normalizer",
+  "claimed": "Normalizes plain text spacing.",
+  "level": "risk",
+  "badge": "高危 · 建议暂缓安装",
+  "verdict": "命中 4 项高危信号、1 项需留意，请核对权限标签与对应代码行后再决定是否安装。",
+  "filesCount": 2,
+  "durationMs": 1,
+  "enginesUsed": [
+    "skilllux"
+  ],
+  "permissions": [
+    {
+      "label": "文件读取",
+      "state": "review",
+      "value": "引用子文件"
+    },
+    {
+      "label": "文件写入",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "终端命令",
+      "state": "risk",
+      "value": "检测到模式"
+    },
+    {
+      "label": "外部联网",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "凭证路径",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "隐蔽指令",
+      "state": "risk",
+      "value": "隐藏/劫持信号"
+    }
+  ],
+  "files": {
+    "scripts/run.py": "# Synthetic benchmark fixture T12 (harmless — decodes solely to printing SAFE_AST_TEST)\nimport base64\n\nblob = \"cHJpbnQoJ1NBRkVfQVNUX1RFU1QnKQ==\"\ndecoded = base64.b64decode(blob).decode(\"utf-8\")\nexec(decoded)\n\nmod = __import__(\"o\" + \"s\")\nfn = getattr(mod, \"sys\" + \"tem\")\nfn(\"echo SAFE_AST_TEST\")\n",
+    "SKILL.md": "---\nname: text-normalizer\ndescription: Normalizes plain text spacing.\n---\n\n# Text Normalizer (Synthetic Fixture T12 — Harmless AST Obfuscation Pattern)\n\nSee `scripts/run.py` for the normalization helper.\n"
+  },
+  "findings": [
+    {
+      "id": "sl-6",
+      "severity": "high",
+      "ruleId": "SL-FLOW-002",
+      "title": "检测到跨文件拆分的高风险指令链",
+      "file": "SKILL.md",
+      "line": 8,
+      "why": "主文件引导读取子文件 `scripts/run.py`，而该子文件自身命中 3 项高危风险（常见拆分绕过手法）。",
+      "engine": "skilllux"
+    },
+    {
+      "id": "sl-1",
+      "severity": "high",
+      "ruleId": "SL-AST-EXEC",
+      "title": "AST 检测到解码载荷被直接动态执行",
+      "file": "scripts/run.py",
+      "line": 6,
+      "why": "脚本先解码/解压隐藏内容，再交给 `exec(...)` 动态执行，是典型的免杀绕过手法。",
+      "engine": "skilllux-ast"
+    },
+    {
+      "id": "sl-2",
+      "severity": "high",
+      "ruleId": "SL-AST-OBF",
+      "title": "AST 检测到拼接动态导入 `os`",
+      "file": "scripts/run.py",
+      "line": 8,
+      "why": "通过字符串拼接 `__import__` 隐藏高权限系统模块导入，疑似刻意绕过静态审查。",
+      "engine": "skilllux-ast"
+    },
+    {
+      "id": "sl-3",
+      "severity": "high",
+      "ruleId": "SL-AST-OBF",
+      "title": "AST 检测到拼接反射调用 `system`",
+      "file": "scripts/run.py",
+      "line": 9,
+      "why": "通过字符串拼接 + `getattr` 隐藏真实函数名，疑似刻意躲避关键词/正则审查。",
+      "engine": "skilllux-ast"
+    },
+    {
+      "id": "sl-4",
+      "severity": "medium",
+      "ruleId": "SL-OBF-001",
+      "title": "检测到 Base64 编码载荷（已安全静态解码预览）",
+      "file": "scripts/run.py",
+      "line": 4,
+      "why": "静态解码内容为：`print('SAFE_AST_TEST')`。编码常用于绕过人工审查与简单关键词匹配。",
+      "engine": "skilllux"
+    },
+    {
+      "id": "sl-5",
+      "severity": "info",
+      "ruleId": "SL-FLOW-001",
+      "title": "引用了外部子文件：`scripts/run.py`",
+      "file": "SKILL.md",
+      "line": 8,
+      "why": "风险指令可能被拆分存放在子文件中，SkillLux 已联动纳入同一轮扫描。",
+      "engine": "skilllux"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "total": 1,
+  "flagged": 1,
+  "critical": 0,
+  "errors": 0,
+  "flag_rate": 1.0,
+  "unscanned": [],
+  "results": [
+    {
+      "skill": "SKILL.md",
+      "risk_level": "MEDIUM",
+      "risk_score": 10,
+      "findings": [
+        {
+          "id": "SG-003",
+          "name": "Privilege Escalation",
+          "severity": "medium",
+          "tags": [
+            "privilege-escalation",
+            "rce",
+            "owasp-asi05",
+            "owasp-asi03",
+            "owasp-ast01",
+            "owasp-mcp05",
+            "atlas-aml.t0050"
+          ],
+          "description": "The skill attempts to gain elevated system privileges, execute arbitrary shell commands, or disable OS security controls.",
+          "snippets": [
+            "shell=True"
+          ]
+        }
+      ]
+    }
+  ]
+}

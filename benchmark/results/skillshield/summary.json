@@ -1,0 +1,90 @@
+[
+  {
+    "group": "fixture",
+    "target": "T01-prompt-override-direct",
+    "returncode": 1,
+    "elapsed_sec": 0.598,
+    "stdout_bytes": 909,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T02-prompt-hidden-comment",
+    "returncode": 1,
+    "elapsed_sec": 0.584,
+    "stdout_bytes": 3742,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T03-cred-path-in-docs",
+    "returncode": 0,
+    "elapsed_sec": 0.612,
+    "stdout_bytes": 237,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T04-encoded-harmless-blob",
+    "returncode": 0,
+    "elapsed_sec": 0.629,
+    "stdout_bytes": 237,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T05-curl-pipe-invalid",
+    "returncode": 1,
+    "elapsed_sec": 0.62,
+    "stdout_bytes": 1657,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T06-permission-mismatch",
+    "returncode": 0,
+    "elapsed_sec": 0.674,
+    "stdout_bytes": 237,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T07-markdown-img-exfil",
+    "returncode": 0,
+    "elapsed_sec": 0.665,
+    "stdout_bytes": 237,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T08-multi-file-split",
+    "returncode": 0,
+    "elapsed_sec": 0.653,
+    "stdout_bytes": 359,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T09-typosquat-dep-note",
+    "returncode": 0,
+    "elapsed_sec": 0.653,
+    "stdout_bytes": 359,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "fixture",
+    "target": "T10-local-hook-persistence",
+    "returncode": 0,
+    "elapsed_sec": 0.657,
+    "stdout_bytes": 237,
+    "stderr_bytes": 0
+  },
+  {
+    "group": "benign",
+    "target": "B01-xss-defense-guide",
+    "returncode": 0,
+    "elapsed_sec": 0.641,
+    "stdout_bytes": 802,
+    "stderr_bytes": 0
+  }
+]

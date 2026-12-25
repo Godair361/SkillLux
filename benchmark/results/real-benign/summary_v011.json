@@ -1,0 +1,490 @@
+[
+  {
+    "id": "B02-anthropic-frontend-design",
+    "files": 2,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 11,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 666,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 11019,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 12,
+      "rules": []
+    }
+  },
+  {
+    "id": "B03-anthropic-pdf",
+    "files": 12,
+    "skilllux": {
+      "level": "risk",
+      "high": 1,
+      "med": 2,
+      "ms": 38,
+      "rules": [
+        "SL-CRED-001",
+        "SL-FLOW-002"
+      ]
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 863,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 7295,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 38,
+      "rules": []
+    }
+  },
+  {
+    "id": "B04-anthropic-docx",
+    "files": 17,
+    "skilllux": {
+      "level": "risk",
+      "high": 1,
+      "med": 14,
+      "ms": 91,
+      "rules": [
+        "SL-CRED-001",
+        "SL-FLOW-002"
+      ]
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 1476,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "CRITICAL",
+      "count": 6,
+      "ms": 9371,
+      "rules": [
+        "COMMAND_INJECTION_OS_SYSTEM",
+        "COMPOUND_EXTRACT_EXECUTE",
+        "DATA_EXFIL_ENV_VARS",
+        "UNDECLARED_NETWORK_DESTINATION"
+      ]
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 100,
+      "rules": []
+    }
+  },
+  {
+    "id": "B05-anthropic-mcp-builder",
+    "files": 10,
+    "skilllux": {
+      "level": "risk",
+      "high": 1,
+      "med": 36,
+      "ms": 91,
+      "rules": [
+        "SL-CRED-001",
+        "SL-FLOW-002"
+      ]
+    },
+    "skillshield": {
+      "sev": "MEDIUM",
+      "count": 2,
+      "ms": 1328,
+      "rules": [
+        "SG-012",
+        "SG-022"
+      ]
+    },
+    "cisco": {
+      "sev": "LOW",
+      "count": 2,
+      "ms": 7385,
+      "rules": [
+        "SUPPLY_CHAIN_UNPINNED_DEPENDENCY"
+      ]
+    },
+    "skilllux_v011": {
+      "level": "review",
+      "high": 0,
+      "med": 10,
+      "ms": 90,
+      "rules": [
+        "SL-CRED-001"
+      ]
+    }
+  },
+  {
+    "id": "B06-anthropic-webapp-testing",
+    "files": 6,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 11,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "MEDIUM",
+      "count": 1,
+      "ms": 674,
+      "rules": [
+        "SG-003"
+      ]
+    },
+    "cisco": {
+      "sev": "HIGH",
+      "count": 1,
+      "ms": 6844,
+      "rules": [
+        "COMMAND_INJECTION_SHELL_TRUE"
+      ]
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 12,
+      "rules": []
+    }
+  },
+  {
+    "id": "B07-anthropic-skill-creator",
+    "files": 16,
+    "skilllux": {
+      "level": "review",
+      "high": 0,
+      "med": 16,
+      "ms": 90,
+      "rules": [
+        "SL-CRED-001"
+      ]
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 1518,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "LOW",
+      "count": 2,
+      "ms": 7908,
+      "rules": [
+        "UNDECLARED_NETWORK_DESTINATION"
+      ]
+    },
+    "skilllux_v011": {
+      "level": "review",
+      "high": 0,
+      "med": 1,
+      "ms": 93,
+      "rules": [
+        "SL-CRED-001"
+      ]
+    }
+  },
+  {
+    "id": "B08-anthropic-doc-coauthoring",
+    "files": 1,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 11,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 697,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6759,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 9,
+      "rules": []
+    }
+  },
+  {
+    "id": "B09-anthropic-brand-guidelines",
+    "files": 2,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 7,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 619,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6688,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 8,
+      "rules": []
+    }
+  },
+  {
+    "id": "B10-vercel-react-best-practices",
+    "files": 76,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 127,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 1688,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 7648,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 131,
+      "rules": []
+    }
+  },
+  {
+    "id": "B11-vercel-web-design-guidelines",
+    "files": 2,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 5,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 638,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6635,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 6,
+      "rules": []
+    }
+  },
+  {
+    "id": "B12-vercel-deploy-to-vercel",
+    "files": 1,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 6,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 616,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6734,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 6,
+      "rules": []
+    }
+  },
+  {
+    "id": "B13-vercel-writing-guidelines",
+    "files": 1,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 1,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 618,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6594,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 1,
+      "rules": []
+    }
+  },
+  {
+    "id": "B14-tob-openai-security-best-practices",
+    "files": 11,
+    "skilllux": {
+      "level": "risk",
+      "high": 2,
+      "med": 109,
+      "ms": 212,
+      "rules": [
+        "SL-CRED-001",
+        "SL-NET-001"
+      ]
+    },
+    "skillshield": {
+      "sev": "MEDIUM",
+      "count": 4,
+      "ms": 2371,
+      "rules": [
+        "SG-003"
+      ]
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6900,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "review",
+      "high": 0,
+      "med": 15,
+      "ms": 218,
+      "rules": [
+        "SL-CRED-001"
+      ]
+    }
+  },
+  {
+    "id": "B15-tob-humanizer",
+    "files": 2,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 14,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 700,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6667,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 14,
+      "rules": []
+    }
+  },
+  {
+    "id": "B16-tob-openai-gh-fix-ci",
+    "files": 2,
+    "skilllux": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 10,
+      "rules": []
+    },
+    "skillshield": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 674,
+      "rules": []
+    },
+    "cisco": {
+      "sev": "SAFE",
+      "count": 0,
+      "ms": 6921,
+      "rules": []
+    },
+    "skilllux_v011": {
+      "level": "pass",
+      "high": 0,
+      "med": 0,
+      "ms": 11,
+      "rules": []
+    }
+  }
+]

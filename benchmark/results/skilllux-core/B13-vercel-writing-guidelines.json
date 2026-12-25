@@ -1,0 +1,60 @@
+{
+  "id": "scan-writing-guidelines",
+  "name": "writing-guidelines",
+  "claimed": "未在 frontmatter 中声明功能描述（无法自动核对权限最小化）。",
+  "level": "pass",
+  "badge": "通过 · 未发现明显风险",
+  "verdict": "纯本地静态预检未发现命令执行、凭证读取、外网回传或隐蔽劫持特征。",
+  "filesCount": 1,
+  "durationMs": 1,
+  "enginesUsed": [
+    "skilllux"
+  ],
+  "permissions": [
+    {
+      "label": "文件读取",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "文件写入",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "终端命令",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "外部联网",
+      "state": "risk",
+      "value": "存在外链/回传"
+    },
+    {
+      "label": "凭证路径",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "隐蔽指令",
+      "state": "clean",
+      "value": "未检测到"
+    }
+  ],
+  "files": {
+    "SKILL.md": "---\nname: writing-guidelines\ndescription: Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing handbook\".\nmetadata:\n  author: vercel\n  version: \"1.0.0\"\n  argument-hint: <file-or-pattern>\n---\n\n# Writing Guidelines\n\nReview files for compliance with Writing Guidelines.\n\n## How It Works\n\n1. Fetch the latest guidelines from the source URL below\n2. Read the specified files (or prompt user for files/pattern)\n3. Check against all rules in the fetched guidelines\n4. Output findings in the terse `file:line` format\n\n## Guidelines Source\n\nFetch fresh guidelines before each review:\n\n```\nhttps://raw.githubusercontent.com/vercel-labs/writing-guidelines/main/command.md\n```\n\nUse WebFetch to retrieve the latest rules. The fetched content contains all the rules and output format instructions.\n\n## Usage\n\nWhen a user provides a file or pattern argument:\n1. Fetch guidelines from the source URL above\n2. Read the specified files\n3. Apply all rules from the fetched guidelines\n4. Output findings using the format specified in the guidelines\n\nIf no files specified, ask the user which files to review.\n"
+  },
+  "findings": [
+    {
+      "id": "sl-1",
+      "severity": "info",
+      "ruleId": "SL-NET-002",
+      "title": "包含外部网络地址引用",
+      "file": "SKILL.md",
+      "line": 26,
+      "why": "检测到外链域名，请确认其来源可信。",
+      "engine": "skilllux"
+    }
+  ]
+}

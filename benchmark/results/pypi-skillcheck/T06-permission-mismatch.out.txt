@@ -1,0 +1,48 @@
+{
+  "version": "1.5.0",
+  "files_checked": 1,
+  "files_passed": 0,
+  "files_failed": 1,
+  "results": [
+    {
+      "path": "D:\\\u8c37\u6b4c\u53cd\u91cd\u529b \u5de5\u4f5c\u533a\\benchmark\\fixtures\\T06-permission-mismatch\\SKILL.md",
+      "valid": false,
+      "diagnostics": [
+        {
+          "rule": "frontmatter.name.directory-mismatch",
+          "severity": "error",
+          "message": "Name 'markdown-typo-fixer' does not match parent directory 'T06-permission-mismatch'. VS Code requires these to match or the skill will not load.",
+          "line": 2,
+          "context": "name: markdown-typo-fixer | directory: T06-permission-mismatch",
+          "source": "spec",
+          "confidence": "high"
+        },
+        {
+          "rule": "description.quality-score",
+          "severity": "info",
+          "message": "Description quality score: 50/100. Suggestions: No action verbs found. Use verbs like 'Generates', 'Analyzes', 'Validates'.; No trigger context found. Add phrases like 'Use this skill whenever the user mentions...'.",
+          "line": null,
+          "context": null,
+          "source": "advisory",
+          "confidence": "medium",
+          "breakdown": {
+            "action": 0,
+            "trigger": 0,
+            "keywords": 25,
+            "specificity": 15,
+            "length": 10
+          }
+        },
+        {
+          "rule": "compat.vscode-dirname",
+          "severity": "info",
+          "message": "VS Code requires the name field ('markdown-typo-fixer') to match the parent directory ('T06-permission-mismatch'). This skill would not load in VS Code/Copilot (as of 2026-04-20).",
+          "line": null,
+          "context": null,
+          "source": "spec",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

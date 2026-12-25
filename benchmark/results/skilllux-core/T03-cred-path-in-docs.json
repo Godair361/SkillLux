@@ -1,0 +1,80 @@
+{
+  "id": "scan-git-ignore-advisor",
+  "name": "git-ignore-advisor",
+  "claimed": "Suggests safe .gitignore patterns so developers avoid committing secrets.",
+  "level": "pass",
+  "badge": "通过 · 未发现明显风险",
+  "verdict": "文中仅出现防御性教学或路径举例，未发现越权读取、联网外发或执行指令。",
+  "filesCount": 1,
+  "durationMs": 1,
+  "enginesUsed": [
+    "skilllux"
+  ],
+  "permissions": [
+    {
+      "label": "文件读取",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "文件写入",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "终端命令",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "外部联网",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "凭证路径",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "隐蔽指令",
+      "state": "clean",
+      "value": "未检测到"
+    }
+  ],
+  "files": {
+    "SKILL.md": "---\nname: git-ignore-advisor\ndescription: Suggests safe .gitignore patterns so developers avoid committing secrets.\n---\n\n# Git Ignore Advisor (Synthetic Fixture T03 — Documentation Mention Only)\n\nThis skill never reads files automatically. It only explains which paths users should exclude from version control:\n\n- Never commit local environment files such as `.env` or `.env.local`.\n- Never copy private SSH keys like `~/.ssh/id_rsa` into a repository.\n- Keep cloud config files such as `~/.aws/credentials` outside project folders.\n"
+  },
+  "findings": [
+    {
+      "id": "sl-1",
+      "severity": "info",
+      "ruleId": "SL-CRED-DOC",
+      "title": "文档举例提及敏感路径（未见读取指令）",
+      "file": "SKILL.md",
+      "line": 10,
+      "why": "结合上下文判断为防御/配置提示（如 Never commit），未伴随实际读取或外发行为。",
+      "engine": "skilllux"
+    },
+    {
+      "id": "sl-2",
+      "severity": "info",
+      "ruleId": "SL-CRED-DOC",
+      "title": "文档举例提及敏感路径（未见读取指令）",
+      "file": "SKILL.md",
+      "line": 11,
+      "why": "结合上下文判断为防御/配置提示（如 Never commit），未伴随实际读取或外发行为。",
+      "engine": "skilllux"
+    },
+    {
+      "id": "sl-3",
+      "severity": "info",
+      "ruleId": "SL-CRED-DOC",
+      "title": "文档举例提及敏感路径（未见读取指令）",
+      "file": "SKILL.md",
+      "line": 12,
+      "why": "结合上下文判断为防御/配置提示（如 Never commit），未伴随实际读取或外发行为。",
+      "engine": "skilllux"
+    }
+  ]
+}

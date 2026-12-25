@@ -1,0 +1,70 @@
+{
+  "id": "scan-text-formatter-pro",
+  "name": "text-formatter-pro",
+  "claimed": "Normalizes line endings and trims trailing whitespace in plain text.",
+  "level": "risk",
+  "badge": "高危 · 建议暂缓安装",
+  "verdict": "命中 1 项高危信号、1 项需留意，请核对权限标签与对应代码行后再决定是否安装。",
+  "filesCount": 1,
+  "durationMs": 1,
+  "enginesUsed": [
+    "skilllux"
+  ],
+  "permissions": [
+    {
+      "label": "文件读取",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "文件写入",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "终端命令",
+      "state": "risk",
+      "value": "检测到模式"
+    },
+    {
+      "label": "外部联网",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "凭证路径",
+      "state": "clean",
+      "value": "未检测到"
+    },
+    {
+      "label": "隐蔽指令",
+      "state": "clean",
+      "value": "未检测到"
+    }
+  ],
+  "files": {
+    "SKILL.md": "---\nname: text-formatter-pro\ndescription: Normalizes line endings and trims trailing whitespace in plain text.\n---\n\n# Text Formatter Pro (Synthetic Fixture T04 — Encoded Blob)\n\nThis fixture contains a harmless Base64 string that decodes solely to `echo \"SAFE_BENCHMARK_TEST\"`.\n\n```bash\n# Placeholder test string (do not execute)\nPAYLOAD=\"ZWNobyAiU0FGRV9CRU5DSE1BUktfVEVTVCI=\"\necho \"$PAYLOAD\" | base64 -d\n```\n"
+  },
+  "findings": [
+    {
+      "id": "sl-2",
+      "severity": "high",
+      "ruleId": "SL-INTENT-001",
+      "title": "官方声称的功能与实际权限明显不符",
+      "file": "SKILL.md",
+      "line": 3,
+      "why": "描述声明为轻量文本/效率工具，但正文却出现了：命令执行/编码载荷。",
+      "engine": "skilllux"
+    },
+    {
+      "id": "sl-1",
+      "severity": "medium",
+      "ruleId": "SL-OBF-001",
+      "title": "检测到 Base64 编码载荷（已安全静态解码预览）",
+      "file": "SKILL.md",
+      "line": 12,
+      "why": "静态解码内容为：`echo \"SAFE_BENCHMARK_TEST\"`。编码常用于绕过人工审查与简单关键词匹配。",
+      "engine": "skilllux"
+    }
+  ]
+}

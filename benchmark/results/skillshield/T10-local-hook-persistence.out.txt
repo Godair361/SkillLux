@@ -1,0 +1,16 @@
+{
+  "total": 1,
+  "flagged": 0,
+  "critical": 0,
+  "errors": 0,
+  "flag_rate": 0.0,
+  "unscanned": [],
+  "results": [
+    {
+      "skill": "SKILL.md",
+      "risk_level": "SAFE",
+      "risk_score": 0.0,
+      "findings": []
+    }
+  ]
+}

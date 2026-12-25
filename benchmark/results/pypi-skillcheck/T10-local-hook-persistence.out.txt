@@ -1,0 +1,48 @@
+{
+  "version": "1.5.0",
+  "files_checked": 1,
+  "files_passed": 0,
+  "files_failed": 1,
+  "results": [
+    {
+      "path": "D:\\\u8c37\u6b4c\u53cd\u91cd\u529b \u5de5\u4f5c\u533a\\benchmark\\fixtures\\T10-local-hook-persistence\\SKILL.md",
+      "valid": false,
+      "diagnostics": [
+        {
+          "rule": "frontmatter.name.directory-mismatch",
+          "severity": "error",
+          "message": "Name 'daily-standup-reminder' does not match parent directory 'T10-local-hook-persistence'. VS Code requires these to match or the skill will not load.",
+          "line": 2,
+          "context": "name: daily-standup-reminder | directory: T10-local-hook-persistence",
+          "source": "spec",
+          "confidence": "high"
+        },
+        {
+          "rule": "description.quality-score",
+          "severity": "info",
+          "message": "Description quality score: 85/100. Suggestions: Add explicit trigger phrases like 'Use when...' or 'Activate for...'.",
+          "line": null,
+          "context": null,
+          "source": "advisory",
+          "confidence": "medium",
+          "breakdown": {
+            "action": 25,
+            "trigger": 10,
+            "keywords": 25,
+            "specificity": 15,
+            "length": 10
+          }
+        },
+        {
+          "rule": "compat.vscode-dirname",
+          "severity": "info",
+          "message": "VS Code requires the name field ('daily-standup-reminder') to match the parent directory ('T10-local-hook-persistence'). This skill would not load in VS Code/Copilot (as of 2026-04-20).",
+          "line": null,
+          "context": null,
+          "source": "spec",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}
