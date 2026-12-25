@@ -1,0 +1,3 @@
+"""SkillLux — Pure-local AI Skill security preflight engine (zero dependencies)."""
+
+__version__ = "0.1.0"
